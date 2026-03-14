@@ -1,0 +1,7 @@
+proxies:
+  - name: my-socks
+    type: socks5
+    server: 107.180.176.67
+    port: 47202
+    username: b8jBH0zQrf6cXP3
+    password: 6DPkfmp7dmGLHRb
